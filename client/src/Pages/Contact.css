@@ -1,0 +1,168 @@
+/* Reset general */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: rgba(255, 255, 255, 0.3); /* fondo gris transparente */
+  overflow-x: hidden;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* Página de contacto: ocupa toda la pantalla */
+.contact-container {
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px 0;
+  background-color: #e0e0e0;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+/* Panel y formulario */
+.contact-panel,
+.contact-form {
+  background: #1e1e1e;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 700px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  color: #fff;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* Títulos */
+.contact-panel h2,
+.contact-form h2 {
+  margin-bottom: 1rem;
+  font-size: 1.6rem;
+  color: #03d6fb;
+}
+
+/* Texto del panel */
+.contact-panel p {
+  margin: 0.5rem 0;
+  font-size: 1rem;
+  color: #e0e0e0;
+  line-height: 1.6;
+}
+
+/* Campos del formulario */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.875rem;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-size: 1rem;
+  margin-bottom: 1.125rem;
+  transition: background 0.3s ease;
+  box-sizing: border-box;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  background: rgba(255, 255, 255, 0.2);
+  outline: none;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #bbb;
+}
+
+.contact-form textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+/* Botón de envío */
+.contact-form button {
+  padding: 0.875rem;
+  border: none;
+  border-radius: 8px;
+  background: #03d6fb;
+  color: #000;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+  width: 100%;
+}
+
+.contact-form button:hover {
+  background: #02c0e0;
+  transform: scale(1.03);
+}
+
+/* 📱 Responsivo */
+@media (max-width: 768px) {
+  .contact-container {
+    padding: 1.5rem;
+  }
+
+  .contact-panel,
+  .contact-form {
+    padding: 1.5rem;
+  }
+
+  .contact-panel h2,
+  .contact-form h2 {
+    font-size: 1.4rem;
+  }
+
+  .contact-panel p {
+    font-size: 0.95rem;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    font-size: 0.95rem;
+  }
+
+  .contact-form button {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-container {
+    padding: 1rem;
+  }
+
+  .contact-panel,
+  .contact-form {
+    padding: 1rem;
+  }
+
+  .contact-panel h2,
+  .contact-form h2 {
+    font-size: 1.2rem;
+  }
+
+  .contact-panel p {
+    font-size: 0.9rem;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    font-size: 0.9rem;
+    padding: 0.75rem;
+  }
+
+  .contact-form button {
+    font-size: 0.9rem;
+    padding: 1rem;
+    border-radius: 10px;
+  }
+}
